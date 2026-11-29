@@ -1,0 +1,6 @@
+*.gguf
+train_data.jsonl
+__pycache__/
+.qodo/
+outputs/
+*.pyc

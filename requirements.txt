@@ -1,0 +1,6 @@
+llama-cpp-python
+gradio
+psutil
+pandas
+datasketch
+rapidfuzz
